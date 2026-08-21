@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Joseph 👋
 
-<!--
-**josephabk/josephabk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering student at Université Saint-Joseph de Beyrouth (USJ), interested in Artificial Intelligence, Machine Learning, and Cybersecurity.
 
-Here are some ideas to get you started:
+I enjoy building practical projects, learning new technologies, and applying programming and problem-solving skills to real-world challenges.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Interests
+- 🤖 Artificial Intelligence & Machine Learning
+- 🔐 Cybersecurity
+- 💻 Software & Computer Engineering
+- ☁️ Cloud Computing
+
+### 🛠️ Technologies
+Python • Scikit-learn • Streamlit • Git • GitHub • Linux
+
+Currently learning more about Machine Learning, Cybersecurity, and cloud technologies.
